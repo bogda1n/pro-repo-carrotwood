@@ -185,6 +185,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*R.E.P.O. · Updated 2026-12-07 · Shared under the MIT License*
+*R.E.P.O. · Updated 2026-12-08 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-07 -->
+<!-- last reviewed 2026-12-08 -->
